@@ -1,0 +1,32 @@
+(buildozer-env) mslmerbay@DESKTOP-55A8O96:/mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER$ tail -80 /tmp/build.log | head -30
+# Create directory /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/app
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/LICENSE
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/requirements
+# Create directory /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/app/arduino/sensor_code
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/arduino/sensor_code/sensor_code.ino
+# Create directory /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/app/src
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/src/main.py
+# Create directory /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/app/src/components
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/src/components/bluetooth_manager.py
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/src/components/data_io.py
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/src/components/depth_calculator.py
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/src/components/grid_manager.py
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/src/components/heatmap.py
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/src/components/surface3d.py
+# Create directory /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/app/src/screens
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/src/screens/main_menu.py
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/src/screens/pointer.py
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/src/screens/splash_screen.py
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/src/screens/underground.py
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/src/screens/__init__.py
+# Create directory /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/app/src/utils
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/src/utils/constants.py
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/src/utils/helpers.py
+# Package the application
+# project.properties updated
+# Run ['/home/mslmerbay/buildozer-env/bin/python3', '-m', 'pythonforandroid.toolchain', 'apk', '--bootstrap', 'sdl2', '--dist_name', 'elixir', '--name', 'ELIXIR TECHNOLOGY', '--version', '0.1', '--package', 'com.elixir.technology.elixir', '--minsdk', '21', '--ndk-api', '21', '--private', '/mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/app', '--android-entrypoint', 'org.kivy.android.PythonActivity', '--android-apptheme', '@android:style/Theme.NoTitleBar', '--orientation', 'portrait', '--window', '--enable-androidx', '--copy-libs', '--arch', 'arm64-v8a', '--arch', 'armeabi-v7a', '--color=always', '--storage-dir=/mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a', '--ndk-api=21', '--ignore-setup-py', '--debug']
+# Cwd /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/python-for-android
+BUILD FAILURE: No main.py(c) found in your app directory. This
+file must exist to act as the entry point for you app. If your app is
+started by a file with a different name, rename it to main.py or add a
+(buildozer-env) mslmerbay@DESKTOP-55A8O96:/mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER$

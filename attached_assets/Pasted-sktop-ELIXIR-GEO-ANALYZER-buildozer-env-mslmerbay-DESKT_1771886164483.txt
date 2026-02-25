@@ -1,0 +1,25 @@
+sktop/ELIXIR-GEO-ANALYZER$
+(buildozer-env) mslmerbay@DESKTOP-55A8O96:/mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER$ buildozer android debug 2>&1 > /tmp/build.log; grep -i "error\|exception\|traceback\|cannot\|fatal\|no such\|ImportError\|ModuleNotFound" /tmp/build.log | grep -v "ENVIRONMENT\|#.*=" | head -30
+[WARNING]: prerequisites.py is experimental and does not support all prerequisites yet.
+[WARNING]: Please report any issues to the python-for-android issue tracker.
+[WARNING]: prerequisites.py is experimental and does not support all prerequisites yet.
+[WARNING]: Please report any issues to the python-for-android issue tracker.
+[WARNING]: prerequisites.py is experimental and does not support all prerequisites yet.
+[WARNING]: Please report any issues to the python-for-android issue tracker.
+[WARNING]: prerequisites.py is experimental and does not support all prerequisites yet.
+[WARNING]: Please report any issues to the python-for-android issue tracker.
+[INFO]:    Recipe kivy: version "2.3.0" requested
+[INFO]:    Will compile for the following archs: armeabi-v7a, arm64-v8a
+[INFO]:    Found Android API target in $ANDROIDAPI: 31
+[INFO]:    Available Android APIs are (31)
+[INFO]:    Requested API target 31 is available, continuing.
+[INFO]:    Found NDK dir in $ANDROIDNDK: /home/mslmerbay/.buildozer/android/platform/android-ndk-r25b
+[INFO]:    Found NDK version 25b
+[INFO]:    Getting NDK API version (i.e. minimum supported API) from user argument
+[INFO]:    ccache is missing, the build will not be optimized in the future.
+[DEBUG]:   All possible dists: [<Distribution: name elixir with recipes (freetype, hostpython3, jpeg, libffi, openssl, png, sdl2_image, sdl2_mixer, sdl2_ttf, sqlite3, python3, sdl2, setuptools, cython, pillow, six, numpy, pyjnius, android, kivy, urllib3, idna, plyer, chardet, requests, certifi)>]
+[DEBUG]:   Dist matching name and arch: [<Distribution: name elixir with recipes (freetype, hostpython3, jpeg, libffi, openssl, png, sdl2_image, sdl2_mixer, sdl2_ttf, sqlite3, python3, sdl2, setuptools, cython, pillow, six, numpy, pyjnius, android, kivy, urllib3, idna, plyer, chardet, requests, certifi)>]
+[DEBUG]:   Dist matching ndk_api and recipe: [<Distribution: name elixir with recipes (freetype, hostpython3, jpeg, libffi, openssl, png, sdl2_image, sdl2_mixer, sdl2_ttf, sqlite3, python3, sdl2, setuptools, cython, pillow, six, numpy, pyjnius, android, kivy, urllib3, idna, plyer, chardet, requests, certifi)>]
+[INFO]:    Of the existing distributions, the following meet the given requirements:
+[INFO]:         elixir: min API 21, includes recipes (freetype, hostpython3, jpeg, libffi, openssl, png, sdl2_image, sdl2_mixer, sdl2_ttf, sqlite3, python3, sdl2, setuptools, cython, pillow, six, numpy, pyjnius, android, kivy, urllib3, idna, plyer, chardet, requests, certifi), built for archs (armeabi-v7a, arm64-v8a)
+[INFO]:    elixir has compatible recipes, using this one

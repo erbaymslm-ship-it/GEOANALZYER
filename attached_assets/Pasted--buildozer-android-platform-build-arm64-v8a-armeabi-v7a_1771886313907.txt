@@ -1,0 +1,465 @@
+.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/dists/elixir/_python_bundle__arm64-v8a/_python_bundle/modules/xxlimited_35.cpython-311.so
+[DEBUG]:        /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/dists/elixir/_python_bundle__arm64-v8a/_python_bundle/modules/zlib.cpython-311.so
+[DEBUG]:        /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/dists/elixir/_python_bundle__arm64-v8a/_python_bundle/modules/_asyncio.cpython-311.so
+[DEBUG]:        /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/dists/elixir/_python_bundle__arm64-v8a/_python_bundle/modules/_bisect.cpython-311.so
+[DEBUG]:        /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/dists/elixir/_python_bundle__arm64-v8a/_python_bundle/modules/_blake2.cpython-311.so
+[DEBUG]:        /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/dists/elixir/_python_bundle__arm64-v8a/_python_bundle/modules/_codecs_cn.cpython-311.so
+[DEBUG]:        /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/dists/elixir/_python_bundle__arm64-v8a/_python_bundle/modules/_codecs_hk.cpython-311.so
+[DEBUG]:        /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/dists/elixir/_python_bundle__arm64-v8a/_python_bundle/modules/_codecs_iso2022.cpython-311.so
+[DEBUG]:        /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/dists/elixir/_python_bundle__arm64-v8a/_python_bundle/modules/_codecs_jp.cpython-311.so
+[DEBUG]:        /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/dists/elixir/_python_bundle__arm64-v8a/_python_bundle/modules/_codecs_kr.cpython-311.so
+[DEBUG]:        /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/dists/elixir/_python_bundle__arm64-v8a/_python_bundle/modules/_codecs_tw.cpython-311.so
+[DEBUG]:        /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/dists/elixir/_python_bundle__arm64-v8a/_python_bundle/modules/_contextvars.cpython-311.so
+[DEBUG]:        /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/dists/elixir/_python_bundle__arm64-v8a/_python_bundle/modules/_csv.cpython-311.so
+[DEBUG]:        /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/dists/elixir/_python_bundle__arm64-v8a/_python_bundle/modules/_ctypes.cpython-311.so
+[DEBUG]:        /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/dists/elixir/_python_bundle__arm64-v8a/_python_bundle/modules/_ctypes_test.cpython-311.so
+[DEBUG]:        /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/dists/elixir/_python_bundle__arm64-v8a/_python_bundle/modules/_datetime.cpython-311.so
+[DEBUG]:        /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/dists/elixir/_python_bundle__arm64-v8a/_python_bundle/modules/_decimal.cpython-311.so
+[DEBUG]:        /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/dists/elixir/_python_bundle__arm64-v8a/_python_bundle/modules/_elementtree.cpython-311.so
+[DEBUG]:        /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/dists/elixir/_python_bundle__arm64-v8a/_python_bundle/modules/_hashlib.cpython-311.so
+[DEBUG]:        /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/dists/elixir/_python_bundle__arm64-v8a/_python_bundle/modules/_heapq.cpython-311.so
+[DEBUG]:        /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/dists/elixir/_python_bundle__arm64-v8a/_python_bundle/modules/_json.cpython-311.so
+[DEBUG]:        /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/dists/elixir/_python_bundle__arm64-v8a/_python_bundle/modules/_lsprof.cpython-311.so
+[DEBUG]:        /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/dists/elixir/_python_bundle__arm64-v8a/_python_bundle/modules/_md5.cpython-311.so
+[DEBUG]:        /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/dists/elixir/_python_bundle__arm64-v8a/_python_bundle/modules/_multibytecodec.cpython-311.so
+[DEBUG]:        /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/dists/elixir/_python_bundle__arm64-v8a/_python_bundle/modules/_multiprocessing.cpython-311.so
+[DEBUG]:        /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/dists/elixir/_python_bundle__arm64-v8a/_python_bundle/modules/_opcode.cpython-311.so
+[DEBUG]:        /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/dists/elixir/_python_bundle__arm64-v8a/_python_bundle/modules/_pickle.cpython-311.so
+[DEBUG]:        /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/dists/elixir/_python_bundle__arm64-v8a/_python_bundle/modules/_posixsubprocess.cpython-311.so
+[DEBUG]:        /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/dists/elixir/_python_bundle__arm64-v8a/_python_bundle/modules/_queue.cpython-311.so
+[DEBUG]:        /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/dists/elixir/_python_bundle__arm64-v8a/_python_bundle/modules/_random.cpython-311.so
+[DEBUG]:        /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/dists/elixir/_python_bundle__arm64-v8a/_python_bundle/modules/_sha1.cpython-311.so
+[DEBUG]:        /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/dists/elixir/_python_bundle__arm64-v8a/_python_bundle/modules/_sha256.cpython-311.so
+[DEBUG]:        /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/dists/elixir/_python_bundle__arm64-v8a/_python_bundle/modules/_sha3.cpython-311.so
+[DEBUG]:        /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/dists/elixir/_python_bundle__arm64-v8a/_python_bundle/modules/_sha512.cpython-311.so
+[DEBUG]:        /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/dists/elixir/_python_bundle__arm64-v8a/_python_bundle/modules/_socket.cpython-311.so
+[DEBUG]:        /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/dists/elixir/_python_bundle__arm64-v8a/_python_bundle/modules/_sqlite3.cpython-311.so
+[DEBUG]:        /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/dists/elixir/_python_bundle__arm64-v8a/_python_bundle/modules/_ssl.cpython-311.so
+[DEBUG]:        /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/dists/elixir/_python_bundle__arm64-v8a/_python_bundle/modules/_statistics.cpython-311.so
+[DEBUG]:        /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/dists/elixir/_python_bundle__arm64-v8a/_python_bundle/modules/_struct.cpython-311.so
+[DEBUG]:        /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/dists/elixir/_python_bundle__arm64-v8a/_python_bundle/modules/_testbuffer.cpython-311.so
+[DEBUG]:        /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/dists/elixir/_python_bundle__arm64-v8a/_python_bundle/modules/_testcapi.cpython-311.so
+[DEBUG]:        /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/dists/elixir/_python_bundle__arm64-v8a/_python_bundle/modules/_testclinic.cpython-311.so
+[DEBUG]:        /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/dists/elixir/_python_bundle__arm64-v8a/_python_bundle/modules/_testimportmultiple.cpython-311.so
+[DEBUG]:        /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/dists/elixir/_python_bundle__arm64-v8a/_python_bundle/modules/_testinternalcapi.cpython-311.so
+[DEBUG]:        /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/dists/elixir/_python_bundle__arm64-v8a/_python_bundle/modules/_testmultiphase.cpython-311.so
+[DEBUG]:        /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/dists/elixir/_python_bundle__arm64-v8a/_python_bundle/modules/_typing.cpython-311.so
+[DEBUG]:        /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/dists/elixir/_python_bundle__arm64-v8a/_python_bundle/modules/_xxsubinterpreters.cpython-311.so
+[DEBUG]:        /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/dists/elixir/_python_bundle__arm64-v8a/_python_bundle/modules/_xxtestfuzz.cpython-311.so
+[DEBUG]:        /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/dists/elixir/_python_bundle__arm64-v8a/_python_bundle/modules/_zoneinfo.cpython-311.so
+[DEBUG]:        /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/dists/elixir/libs/arm64-v8a/libcrypto1.1.so
+[DEBUG]:        /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/dists/elixir/libs/arm64-v8a/libffi.so
+[DEBUG]:        /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/dists/elixir/libs/arm64-v8a/libfreetype.so
+[DEBUG]:        /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/dists/elixir/libs/arm64-v8a/libmain.so
+[DEBUG]:        /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/dists/elixir/libs/arm64-v8a/libpng16.so
+[DEBUG]:        /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/dists/elixir/libs/arm64-v8a/libpython3.11.so
+[DEBUG]:        /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/dists/elixir/libs/arm64-v8a/libSDL2.so
+[DEBUG]:        /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/dists/elixir/libs/arm64-v8a/libSDL2_image.so
+[DEBUG]:        /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/dists/elixir/libs/arm64-v8a/libSDL2_mixer.so
+[DEBUG]:        /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/dists/elixir/libs/arm64-v8a/libSDL2_ttf.so
+[DEBUG]:        /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/dists/elixir/libs/arm64-v8a/libsqlite3.so
+[DEBUG]:        /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/dists/elixir/libs/arm64-v8a/libssl1.1.so
+[DEBUG]:        /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/dists/elixir/libs/armeabi-v7a/libcrypto1.1.so
+[DEBUG]:        /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/dists/elixir/libs/armeabi-v7a/libffi.so
+[DEBUG]:        /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/dists/elixir/libs/armeabi-v7a/libfreetype.so
+[DEBUG]:        /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/dists/elixir/libs/armeabi-v7a/libmain.so
+[DEBUG]:        /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/dists/elixir/libs/armeabi-v7a/libpng16.so
+[DEBUG]:        /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/dists/elixir/libs/armeabi-v7a/libpython3.11.so
+[DEBUG]:        /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/dists/elixir/libs/armeabi-v7a/libSDL2.so
+[DEBUG]:        /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/dists/elixir/libs/armeabi-v7a/libSDL2_image.so
+[DEBUG]:        /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/dists/elixir/libs/armeabi-v7a/libSDL2_mixer.so
+[DEBUG]:        /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/dists/elixir/libs/armeabi-v7a/libSDL2_ttf.so
+[DEBUG]:        /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/dists/elixir/libs/armeabi-v7a/libsqlite3.so
+[DEBUG]:        /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/dists/elixir/libs/armeabi-v7a/libssl1.1.so
+[INFO]:    Stripping libraries in private dir
+[INFO]:    Frying eggs in /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/dists/elixir/_python_bundle__arm64-v8a/_python_bundle/site-packages
+[INFO]:    <- directory context /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/python-for-android
+[INFO]:    Copying in SDL2 .java files from: /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/bootstrap_builds/sdl2/jni/SDL/android-project/app/src/main/java/org/libsdl/app
+[INFO]:    -> directory context /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/dists/elixir
+[INFO]:    Saving distribution info
+[INFO]:    <- directory context /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/python-for-android
+[INFO]:    # Your distribution was created successfully, exiting.
+[INFO]:    Dist can be found at (for now) /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/dists/elixir
+
+
+
+
+
+
+# Build the application #1
+# Copy application source from /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER
+# Create directory /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/app
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/LICENSE
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/requirements
+# Create directory /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/app/arduino/sensor_code
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/arduino/sensor_code/sensor_code.ino
+# Create directory /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/app/ELIXIR-GEO-ANALYZER
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/ELIXIR-GEO-ANALYZER/LICENSE
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/ELIXIR-GEO-ANALYZER/requirements.txt
+# Create directory /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/app/ELIXIR-GEO-ANALYZER/arduino/sensor_code
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/ELIXIR-GEO-ANALYZER/arduino/sensor_code/sensor_code.ino
+# Create directory /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/app/ELIXIR-GEO-ANALYZER/attached_assets
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/ELIXIR-GEO-ANALYZER/attached_assets/image_1771850899787.png
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/ELIXIR-GEO-ANALYZER/attached_assets/image_1771851001839.png
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/ELIXIR-GEO-ANALYZER/attached_assets/image_1771851065924.png
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/ELIXIR-GEO-ANALYZER/attached_assets/image_1771851196894.png
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/ELIXIR-GEO-ANALYZER/attached_assets/image_1771851219987.png
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/ELIXIR-GEO-ANALYZER/attached_assets/image_1771852509433.png
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/ELIXIR-GEO-ANALYZER/attached_assets/image_1771854266951.png
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/ELIXIR-GEO-ANALYZER/attached_assets/Pasted--default-home-mslmerbay-local-share-python-for--1771852_1771852373806.txt
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/ELIXIR-GEO-ANALYZER/attached_assets/Pasted--include-SoftwareSerial-h-SoftwareSerial-SerialBT-10-11_1771862109507.txt
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/ELIXIR-GEO-ANALYZER/attached_assets/Pasted--Search-for-Java-keytool-keytool-found-at-usr-lib-jvm-j_1771852300464.txt
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/ELIXIR-GEO-ANALYZER/attached_assets/Pasted-Cloning-into-python-for-android-0m-1-34m-Check-configur_1771851362159.txt
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/ELIXIR-GEO-ANALYZER/attached_assets/Pasted-udo-apt-install-y-python3-pip-git-zip-unzip-openjdk-17-_1771852193120.txt
+# Create directory /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/app/ELIXIR-GEO-ANALYZER/src
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/ELIXIR-GEO-ANALYZER/src/main.py
+# Create directory /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/app/ELIXIR-GEO-ANALYZER/src/assets
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/ELIXIR-GEO-ANALYZER/src/assets/elixir_logo.png
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/ELIXIR-GEO-ANALYZER/src/assets/icon_3d.png
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/ELIXIR-GEO-ANALYZER/src/assets/icon_bluetooth.png
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/ELIXIR-GEO-ANALYZER/src/assets/icon_export.png
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/ELIXIR-GEO-ANALYZER/src/assets/icon_heatmap.png
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/ELIXIR-GEO-ANALYZER/src/assets/icon_pointer.png
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/ELIXIR-GEO-ANALYZER/src/assets/icon_settings.png
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/ELIXIR-GEO-ANALYZER/src/assets/icon_underground.png
+# Create directory /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/app/ELIXIR-GEO-ANALYZER/src/components
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/ELIXIR-GEO-ANALYZER/src/components/bluetooth_manager.py
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/ELIXIR-GEO-ANALYZER/src/components/data_io.py
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/ELIXIR-GEO-ANALYZER/src/components/depth_calculator.py
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/ELIXIR-GEO-ANALYZER/src/components/filters.py
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/ELIXIR-GEO-ANALYZER/src/components/grid_manager.py
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/ELIXIR-GEO-ANALYZER/src/components/heatmap.py
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/ELIXIR-GEO-ANALYZER/src/components/sound_manager.py
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/ELIXIR-GEO-ANALYZER/src/components/surface3d.py
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/ELIXIR-GEO-ANALYZER/src/components/voxel_view.py
+# Create directory /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/app/ELIXIR-GEO-ANALYZER/src/screens
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/ELIXIR-GEO-ANALYZER/src/screens/main_menu.py
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/ELIXIR-GEO-ANALYZER/src/screens/pointer.py
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/ELIXIR-GEO-ANALYZER/src/screens/settings_screen.py
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/ELIXIR-GEO-ANALYZER/src/screens/splash_screen.py
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/ELIXIR-GEO-ANALYZER/src/screens/underground.py
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/ELIXIR-GEO-ANALYZER/src/screens/__init__.py
+# Create directory /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/app/ELIXIR-GEO-ANALYZER/src/utils
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/ELIXIR-GEO-ANALYZER/src/utils/constants.py
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/ELIXIR-GEO-ANALYZER/src/utils/helpers.py
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/ELIXIR-GEO-ANALYZER/src/utils/theme.py
+# Create directory /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/app/src
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/src/main.py
+# Create directory /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/app/src/components
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/src/components/bluetooth_manager.py
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/src/components/data_io.py
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/src/components/depth_calculator.py
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/src/components/grid_manager.py
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/src/components/heatmap.py
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/src/components/surface3d.py
+# Create directory /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/app/src/screens
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/src/screens/main_menu.py
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/src/screens/pointer.py
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/src/screens/splash_screen.py
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/src/screens/underground.py
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/src/screens/__init__.py
+# Create directory /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/app/src/utils
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/src/utils/constants.py
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/src/utils/helpers.py
+# Package the application
+# project.properties updated
+# Run ['/home/mslmerbay/buildozer-env/bin/python3', '-m', 'pythonforandroid.toolchain', 'apk', '--bootstrap', 'sdl2', '--dist_name', 'elixir', '--name', 'ELIXIR TECHNOLOGY', '--version', '0.1', '--package', 'com.elixir.technology.elixir', '--minsdk', '21', '--ndk-api', '21', '--private', '/mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/app', '--android-entrypoint', 'org.kivy.android.PythonActivity', '--android-apptheme', '@android:style/Theme.NoTitleBar', '--orientation', 'portrait', '--window', '--enable-androidx', '--copy-libs', '--arch', 'arm64-v8a', '--arch', 'armeabi-v7a', '--color=always', '--storage-dir=/mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a', '--ndk-api=21', '--ignore-setup-py', '--debug']
+# Cwd /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/python-for-android
+[WARNING]: prerequisites.py is experimental and does not support all prerequisites yet.
+[WARNING]: Please report any issues to the python-for-android issue tracker.
+[WARNING]: prerequisites.py is experimental and does not support all prerequisites yet.
+[WARNING]: Please report any issues to the python-for-android issue tracker.
+[INFO]:    Will compile for the following archs: armeabi-v7a, arm64-v8a
+[INFO]:    Found Android API target in $ANDROIDAPI: 31
+[INFO]:    Available Android APIs are (31)
+[INFO]:    Requested API target 31 is available, continuing.
+[INFO]:    Found NDK dir in $ANDROIDNDK: /home/mslmerbay/.buildozer/android/platform/android-ndk-r25b
+[INFO]:    Found NDK version 25b
+[INFO]:    Getting NDK API version (i.e. minimum supported API) from user argument
+[INFO]:    ccache is missing, the build will not be optimized in the future.
+[DEBUG]:   All possible dists: [<Distribution: name elixir with recipes (freetype, hostpython3, jpeg, libffi, openssl, png, sdl2_image, sdl2_mixer, sdl2_ttf, sqlite3, python3, sdl2, setuptools, cython, pillow, six, numpy, pyjnius, android, kivy, urllib3, idna, plyer, chardet, requests, certifi)>]
+[DEBUG]:   Dist matching name and arch: [<Distribution: name elixir with recipes (freetype, hostpython3, jpeg, libffi, openssl, png, sdl2_image, sdl2_mixer, sdl2_ttf, sqlite3, python3, sdl2, setuptools, cython, pillow, six, numpy, pyjnius, android, kivy, urllib3, idna, plyer, chardet, requests, certifi)>]
+[DEBUG]:   Dist matching ndk_api and recipe: [<Distribution: name elixir with recipes (freetype, hostpython3, jpeg, libffi, openssl, png, sdl2_image, sdl2_mixer, sdl2_ttf, sqlite3, python3, sdl2, setuptools, cython, pillow, six, numpy, pyjnius, android, kivy, urllib3, idna, plyer, chardet, requests, certifi)>]
+[INFO]:    Of the existing distributions, the following meet the given requirements:
+[INFO]:         elixir: min API 21, includes recipes (freetype, hostpython3, jpeg, libffi, openssl, png, sdl2_image, sdl2_mixer, sdl2_ttf, sqlite3, python3, sdl2, setuptools, cython, pillow, six, numpy, pyjnius, android, kivy, urllib3, idna, plyer, chardet, requests, certifi), built for archs (armeabi-v7a, arm64-v8a)
+[INFO]:    elixir has compatible recipes, using this one
+[DEBUG]:   All possible dists: [<Distribution: name elixir with recipes (freetype, hostpython3, jpeg, libffi, openssl, png, sdl2_image, sdl2_mixer, sdl2_ttf, sqlite3, python3, sdl2, setuptools, cython, pillow, six, numpy, pyjnius, android, kivy, urllib3, idna, plyer, chardet, requests, certifi)>]
+[DEBUG]:   Dist matching name and arch: [<Distribution: name elixir with recipes (freetype, hostpython3, jpeg, libffi, openssl, png, sdl2_image, sdl2_mixer, sdl2_ttf, sqlite3, python3, sdl2, setuptools, cython, pillow, six, numpy, pyjnius, android, kivy, urllib3, idna, plyer, chardet, requests, certifi)>]
+[DEBUG]:   Dist matching ndk_api and recipe: [<Distribution: name elixir with recipes (freetype, hostpython3, jpeg, libffi, openssl, png, sdl2_image, sdl2_mixer, sdl2_ttf, sqlite3, python3, sdl2, setuptools, cython, pillow, six, numpy, pyjnius, android, kivy, urllib3, idna, plyer, chardet, requests, certifi)>]
+[INFO]:    Of the existing distributions, the following meet the given requirements:
+[INFO]:         elixir: min API 21, includes recipes (freetype, hostpython3, jpeg, libffi, openssl, png, sdl2_image, sdl2_mixer, sdl2_ttf, sqlite3, python3, sdl2, setuptools, cython, pillow, six, numpy, pyjnius, android, kivy, urllib3, idna, plyer, chardet, requests, certifi), built for archs (armeabi-v7a, arm64-v8a)
+[INFO]:    elixir has compatible recipes, using this one
+[INFO]:    -> directory context /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/bootstrap_builds/sdl2
+[INFO]:    <- directory context /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/python-for-android
+[INFO]:    -> directory context /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/dists/elixir
+BUILD FAILURE: No main.py(c) found in your app directory. This
+file must exist to act as the entry point for you app. If your app is
+started by a file with a different name, rename it to main.py or add a
+main.py that loads it.
+# Command failed: ['/home/mslmerbay/buildozer-env/bin/python3', '-m', 'pythonforandroid.toolchain', 'apk', '--bootstrap', 'sdl2', '--dist_name', 'elixir', '--name', 'ELIXIR TECHNOLOGY', '--version', '0.1', '--package', 'com.elixir.technology.elixir', '--minsdk', '21', '--ndk-api', '21', '--private', '/mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/app', '--android-entrypoint', 'org.kivy.android.PythonActivity', '--android-apptheme', '@android:style/Theme.NoTitleBar', '--orientation', 'portrait', '--window', '--enable-androidx', '--copy-libs', '--arch', 'arm64-v8a', '--arch', 'armeabi-v7a', '--color=always', '--storage-dir=/mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a', '--ndk-api=21', '--ignore-setup-py', '--debug']
+# ENVIRONMENT:
+#     SHELL = '/bin/bash'
+#     WSL2_GUI_APPS_ENABLED = '1'
+#     WSL_DISTRO_NAME = 'Ubuntu'
+#     NAME = 'DESKTOP-55A8O96'
+#     PWD = '/mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER'
+#     LOGNAME = 'mslmerbay'
+#     HOME = '/home/mslmerbay'
+#     LANG = 'C.UTF-8'
+#     WSL_INTEROP = '/run/WSL/328_interop'
+#     LS_COLORS = 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:'
+#     VIRTUAL_ENV = '/home/mslmerbay/buildozer-env'
+#     WAYLAND_DISPLAY = 'wayland-0'
+#     LESSCLOSE = '/usr/bin/lesspipe %s %s'
+#     TERM = 'xterm-256color'
+#     LESSOPEN = '| /usr/bin/lesspipe %s'
+#     USER = 'mslmerbay'
+#     DISPLAY = ':0'
+#     SHLVL = '1'
+#     VIRTUAL_ENV_PROMPT = '(buildozer-env) '
+#     XDG_RUNTIME_DIR = '/run/user/1000/'
+#     PS1 = ('(buildozer-env) \\[\\e]0;\\u@\\h: '
+ '\\w\\a\\]${debian_chroot:+($debian_chroot)}\\[\\033[01;32m\\]\\u@\\h\\[\\033[00m\\]:\\[\\033[01;34m\\]\\w\\[\\033[00m\\]\\$ ')
+#     WSLENV = ''
+#     XDG_DATA_DIRS = '/usr/local/share:/usr/share:/var/lib/snapd/desktop'
+#     PATH = ('/home/mslmerbay/.buildozer/android/platform/apache-ant-1.9.4/bin:/home/mslmerbay/buildozer-env/bin:/home/mslmerbay/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Windows/system32:/mnt/c/Windows:/mnt/c/Windows/System32/Wbem:/mnt/c/Windows/System32/WindowsPowerShell/v1.0/:/mnt/c/Windows/System32/OpenSSH/:/mnt/c/Program '
+ 'Files/NVIDIA Corporation/NVIDIA App/NvDLISR:/mnt/c/Program Files '
+ '(x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program '
+ 'Files/nodejs/:/mnt/c/Program '
+ 'Files/Git/cmd:/mnt/c/Users/erbay/AppData/Local/Programs/Python/Python37-32/Scripts/:/mnt/c/Users/erbay/AppData/Local/Programs/Python/Python37-32/:/mnt/c/Users/erbay/AppData/Local/Programs/Python/Python311-32/Scripts/:/mnt/c/Users/erbay/AppData/Local/Programs/Python/Python311-32/:/mnt/c/Users/erbay/AppData/Local/Programs/Python/Python311/Scripts/:/mnt/c/Users/erbay/AppData/Local/Programs/Python/Python311/:/mnt/c/Users/erbay/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/erbay/AppData/Local/Programs/Microsoft '
+ 'VS '
+ 'Code/bin:/mnt/c/Users/erbay/AppData/Roaming/npm:/mnt/c/Users/erbay/AppData/Local/Programs/Ollama:/snap/bin:/home/mslmerbay/.local/bin')
+#     DBUS_SESSION_BUS_ADDRESS = 'unix:path=/run/user/1000/bus'
+#     HOSTTYPE = 'x86_64'
+#     PULSE_SERVER = 'unix:/mnt/wslg/PulseServer'
+#     OLDPWD = '/mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER'
+#     _ = '/home/mslmerbay/buildozer-env/bin/buildozer'
+#     PACKAGES_PATH = '/home/mslmerbay/.buildozer/android/packages'
+#     ANDROIDSDK = '/home/mslmerbay/.buildozer/android/platform/android-sdk'
+#     ANDROIDNDK = '/home/mslmerbay/.buildozer/android/platform/android-ndk-r25b'
+#     ANDROIDAPI = '31'
+#     ANDROIDMINAPI = '21'
+#
+# Buildozer failed to execute the last command
+# The error might be hidden in the log above this error
+# Please read the full log, and search for it before
+# raising an issue with buildozer itself.
+(buildozer-env) mslmerbay@DESKTOP-55A8O96:/mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZE(buildozer-env) mslmerbay@DESKTOP-55A8O96:/mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER$
+(buildozer-env) mslmerbay@DESKTOP-55A8O96:/mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER$ buildozer android debug 2>&1 | tail -50
+main.py that loads it.
+# Command failed: ['/home/mslmerbay/buildozer-env/bin/python3', '-m', 'pythonforandroid.toolchain', 'apk', '--bootstrap', 'sdl2', '--dist_name', 'elixir', '--name', 'ELIXIR TECHNOLOGY', '--version', '0.1', '--package', 'com.elixir.technology.elixir', '--minsdk', '21', '--ndk-api', '21', '--private', '/mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/app', '--android-entrypoint', 'org.kivy.android.PythonActivity', '--android-apptheme', '@android:style/Theme.NoTitleBar', '--orientation', 'portrait', '--window', '--enable-androidx', '--copy-libs', '--arch', 'arm64-v8a', '--arch', 'armeabi-v7a', '--color=always', '--storage-dir=/mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a', '--ndk-api=21', '--ignore-setup-py', '--debug']
+# ENVIRONMENT:
+#     SHELL = '/bin/bash'
+#     WSL2_GUI_APPS_ENABLED = '1'
+#     WSL_DISTRO_NAME = 'Ubuntu'
+#     NAME = 'DESKTOP-55A8O96'
+#     PWD = '/mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER'
+#     LOGNAME = 'mslmerbay'
+#     HOME = '/home/mslmerbay'
+#     LANG = 'C.UTF-8'
+#     WSL_INTEROP = '/run/WSL/328_interop'
+#     LS_COLORS = 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:'
+#     VIRTUAL_ENV = '/home/mslmerbay/buildozer-env'
+#     WAYLAND_DISPLAY = 'wayland-0'
+#     LESSCLOSE = '/usr/bin/lesspipe %s %s'
+#     TERM = 'xterm-256color'
+#     LESSOPEN = '| /usr/bin/lesspipe %s'
+#     USER = 'mslmerbay'
+#     DISPLAY = ':0'
+#     SHLVL = '1'
+#     VIRTUAL_ENV_PROMPT = '(buildozer-env) '
+#     XDG_RUNTIME_DIR = '/run/user/1000/'
+#     PS1 = ('(buildozer-env) \\[\\e]0;\\u@\\h: '
+ '\\w\\a\\]${debian_chroot:+($debian_chroot)}\\[\\033[01;32m\\]\\u@\\h\\[\\033[00m\\]:\\[\\033[01;34m\\]\\w\\[\\033[00m\\]\\$ ')
+#     WSLENV = ''
+#     XDG_DATA_DIRS = '/usr/local/share:/usr/share:/var/lib/snapd/desktop'
+#     PATH = ('/home/mslmerbay/.buildozer/android/platform/apache-ant-1.9.4/bin:/home/mslmerbay/buildozer-env/bin:/home/mslmerbay/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Windows/system32:/mnt/c/Windows:/mnt/c/Windows/System32/Wbem:/mnt/c/Windows/System32/WindowsPowerShell/v1.0/:/mnt/c/Windows/System32/OpenSSH/:/mnt/c/Program '
+ 'Files/NVIDIA Corporation/NVIDIA App/NvDLISR:/mnt/c/Program Files '
+ '(x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program '
+ 'Files/nodejs/:/mnt/c/Program '
+ 'Files/Git/cmd:/mnt/c/Users/erbay/AppData/Local/Programs/Python/Python37-32/Scripts/:/mnt/c/Users/erbay/AppData/Local/Programs/Python/Python37-32/:/mnt/c/Users/erbay/AppData/Local/Programs/Python/Python311-32/Scripts/:/mnt/c/Users/erbay/AppData/Local/Programs/Python/Python311-32/:/mnt/c/Users/erbay/AppData/Local/Programs/Python/Python311/Scripts/:/mnt/c/Users/erbay/AppData/Local/Programs/Python/Python311/:/mnt/c/Users/erbay/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/erbay/AppData/Local/Programs/Microsoft '
+ 'VS '
+ 'Code/bin:/mnt/c/Users/erbay/AppData/Roaming/npm:/mnt/c/Users/erbay/AppData/Local/Programs/Ollama:/snap/bin:/home/mslmerbay/.local/bin')
+#     DBUS_SESSION_BUS_ADDRESS = 'unix:path=/run/user/1000/bus'
+#     HOSTTYPE = 'x86_64'
+#     PULSE_SERVER = 'unix:/mnt/wslg/PulseServer'
+#     OLDPWD = '/mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER'
+#     _ = '/home/mslmerbay/buildozer-env/bin/buildozer'
+#     PACKAGES_PATH = '/home/mslmerbay/.buildozer/android/packages'
+#     ANDROIDSDK = '/home/mslmerbay/.buildozer/android/platform/android-sdk'
+#     ANDROIDNDK = '/home/mslmerbay/.buildozer/android/platform/android-ndk-r25b'
+#     ANDROIDAPI = '31'
+#     ANDROIDMINAPI = '21'
+#
+# Buildozer failed to execute the last command
+# The error might be hidden in the log above this error
+# Please read the full log, and search for it before
+# raising an issue with buildozer itself.
+# In case of a bug report, please add a full log with log_level = 2
+(buildozer-env) mslmerbay@DESKTOP-55A8O96:/mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER$
+(buildozer-env) mslmerbay@DESKTOP-55A8O96:/mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER$ buildozer android debug 2>&1 | grep -i "error\|exception\|failed\|no module\|not found" | head -20
+# Command failed: ['/home/mslmerbay/buildozer-env/bin/python3', '-m', 'pythonforandroid.toolchain', 'apk', '--bootstrap', 'sdl2', '--dist_name', 'elixir', '--name', 'ELIXIR TECHNOLOGY', '--version', '0.1', '--package', 'com.elixir.technology.elixir', '--minsdk', '21', '--ndk-api', '21', '--private', '/mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/app', '--android-entrypoint', 'org.kivy.android.PythonActivity', '--android-apptheme', '@android:style/Theme.NoTitleBar', '--orientation', 'portrait', '--window', '--enable-androidx', '--copy-libs', '--arch', 'arm64-v8a', '--arch', 'armeabi-v7a', '--color=always', '--storage-dir=/mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a', '--ndk-api=21', '--ignore-setup-py', '--debug']
+# Buildozer failed to execute the last command
+(buildozer-env) mslmerbay@DESKTOP-55A8O96:/mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER$ rm -rf /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/ELIXIR-GEO-ANALYZER
+ /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/app
+buildozer android debug 2>&1 | tail -100(buildozer-env) mslmerbay@DESKTOP-55A8O96:/mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER$ rm -rf /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/app
+(buildozer-env) mslmerbay@DESKTOP-55A8O96:/mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER$ buildozer android debug 2>&1 | tail -100
+# Create directory /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/app/src/components
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/src/components/bluetooth_manager.py
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/src/components/data_io.py
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/src/components/depth_calculator.py
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/src/components/grid_manager.py
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/src/components/heatmap.py
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/src/components/surface3d.py
+# Create directory /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/app/src/screens
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/src/screens/main_menu.py
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/src/screens/pointer.py
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/src/screens/splash_screen.py
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/src/screens/underground.py
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/src/screens/__init__.py
+# Create directory /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/app/src/utils
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/src/utils/constants.py
+# Copy /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/src/utils/helpers.py
+# Package the application
+# project.properties updated
+# Run ['/home/mslmerbay/buildozer-env/bin/python3', '-m', 'pythonforandroid.toolchain', 'apk', '--bootstrap', 'sdl2', '--dist_name', 'elixir', '--name', 'ELIXIR TECHNOLOGY', '--version', '0.1', '--package', 'com.elixir.technology.elixir', '--minsdk', '21', '--ndk-api', '21', '--private', '/mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/app', '--android-entrypoint', 'org.kivy.android.PythonActivity', '--android-apptheme', '@android:style/Theme.NoTitleBar', '--orientation', 'portrait', '--window', '--enable-androidx', '--copy-libs', '--arch', 'arm64-v8a', '--arch', 'armeabi-v7a', '--color=always', '--storage-dir=/mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a', '--ndk-api=21', '--ignore-setup-py', '--debug']
+# Cwd /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/python-for-android
+[WARNING]: prerequisites.py is experimental and does not support all prerequisites yet.
+[WARNING]: Please report any issues to the python-for-android issue tracker.
+[WARNING]: prerequisites.py is experimental and does not support all prerequisites yet.
+[WARNING]: Please report any issues to the python-for-android issue tracker.
+[INFO]:    Will compile for the following archs: arm64-v8a, armeabi-v7a
+[INFO]:    Found Android API target in $ANDROIDAPI: 31
+[INFO]:    Available Android APIs are (31)
+[INFO]:    Requested API target 31 is available, continuing.
+[INFO]:    Found NDK dir in $ANDROIDNDK: /home/mslmerbay/.buildozer/android/platform/android-ndk-r25b
+[INFO]:    Found NDK version 25b
+[INFO]:    Getting NDK API version (i.e. minimum supported API) from user argument
+[INFO]:    ccache is missing, the build will not be optimized in the future.
+[DEBUG]:   All possible dists: [<Distribution: name elixir with recipes (freetype, hostpython3, jpeg, libffi, openssl, png, sdl2_image, sdl2_mixer, sdl2_ttf, sqlite3, python3, sdl2, setuptools, cython, pillow, six, numpy, pyjnius, android, kivy, urllib3, idna, plyer, chardet, requests, certifi)>]
+[DEBUG]:   Dist matching name and arch: [<Distribution: name elixir with recipes (freetype, hostpython3, jpeg, libffi, openssl, png, sdl2_image, sdl2_mixer, sdl2_ttf, sqlite3, python3, sdl2, setuptools, cython, pillow, six, numpy, pyjnius, android, kivy, urllib3, idna, plyer, chardet, requests, certifi)>]
+[DEBUG]:   Dist matching ndk_api and recipe: [<Distribution: name elixir with recipes (freetype, hostpython3, jpeg, libffi, openssl, png, sdl2_image, sdl2_mixer, sdl2_ttf, sqlite3, python3, sdl2, setuptools, cython, pillow, six, numpy, pyjnius, android, kivy, urllib3, idna, plyer, chardet, requests, certifi)>]
+[INFO]:    Of the existing distributions, the following meet the given requirements:
+[INFO]:         elixir: min API 21, includes recipes (freetype, hostpython3, jpeg, libffi, openssl, png, sdl2_image, sdl2_mixer, sdl2_ttf, sqlite3, python3, sdl2, setuptools, cython, pillow, six, numpy, pyjnius, android, kivy, urllib3, idna, plyer, chardet, requests, certifi), built for archs (armeabi-v7a, arm64-v8a)
+[INFO]:    elixir has compatible recipes, using this one
+[DEBUG]:   All possible dists: [<Distribution: name elixir with recipes (freetype, hostpython3, jpeg, libffi, openssl, png, sdl2_image, sdl2_mixer, sdl2_ttf, sqlite3, python3, sdl2, setuptools, cython, pillow, six, numpy, pyjnius, android, kivy, urllib3, idna, plyer, chardet, requests, certifi)>]
+[DEBUG]:   Dist matching name and arch: [<Distribution: name elixir with recipes (freetype, hostpython3, jpeg, libffi, openssl, png, sdl2_image, sdl2_mixer, sdl2_ttf, sqlite3, python3, sdl2, setuptools, cython, pillow, six, numpy, pyjnius, android, kivy, urllib3, idna, plyer, chardet, requests, certifi)>]
+[DEBUG]:   Dist matching ndk_api and recipe: [<Distribution: name elixir with recipes (freetype, hostpython3, jpeg, libffi, openssl, png, sdl2_image, sdl2_mixer, sdl2_ttf, sqlite3, python3, sdl2, setuptools, cython, pillow, six, numpy, pyjnius, android, kivy, urllib3, idna, plyer, chardet, requests, certifi)>]
+[INFO]:    Of the existing distributions, the following meet the given requirements:
+[INFO]:         elixir: min API 21, includes recipes (freetype, hostpython3, jpeg, libffi, openssl, png, sdl2_image, sdl2_mixer, sdl2_ttf, sqlite3, python3, sdl2, setuptools, cython, pillow, six, numpy, pyjnius, android, kivy, urllib3, idna, plyer, chardet, requests, certifi), built for archs (armeabi-v7a, arm64-v8a)
+[INFO]:    elixir has compatible recipes, using this one
+[INFO]:    -> directory context /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/bootstrap_builds/sdl2
+[INFO]:    <- directory context /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/python-for-android
+[INFO]:    -> directory context /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/dists/elixir
+BUILD FAILURE: No main.py(c) found in your app directory. This
+file must exist to act as the entry point for you app. If your app is
+started by a file with a different name, rename it to main.py or add a
+main.py that loads it.
+# Command failed: ['/home/mslmerbay/buildozer-env/bin/python3', '-m', 'pythonforandroid.toolchain', 'apk', '--bootstrap', 'sdl2', '--dist_name', 'elixir', '--name', 'ELIXIR TECHNOLOGY', '--version', '0.1', '--package', 'com.elixir.technology.elixir', '--minsdk', '21', '--ndk-api', '21', '--private', '/mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/app', '--android-entrypoint', 'org.kivy.android.PythonActivity', '--android-apptheme', '@android:style/Theme.NoTitleBar', '--orientation', 'portrait', '--window', '--enable-androidx', '--copy-libs', '--arch', 'arm64-v8a', '--arch', 'armeabi-v7a', '--color=always', '--storage-dir=/mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a', '--ndk-api=21', '--ignore-setup-py', '--debug']
+# ENVIRONMENT:
+#     SHELL = '/bin/bash'
+#     WSL2_GUI_APPS_ENABLED = '1'
+#     WSL_DISTRO_NAME = 'Ubuntu'
+#     NAME = 'DESKTOP-55A8O96'
+#     PWD = '/mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER'
+#     LOGNAME = 'mslmerbay'
+#     HOME = '/home/mslmerbay'
+#     LANG = 'C.UTF-8'
+#     WSL_INTEROP = '/run/WSL/328_interop'
+#     LS_COLORS = 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:'
+#     VIRTUAL_ENV = '/home/mslmerbay/buildozer-env'
+#     WAYLAND_DISPLAY = 'wayland-0'
+#     LESSCLOSE = '/usr/bin/lesspipe %s %s'
+#     TERM = 'xterm-256color'
+#     LESSOPEN = '| /usr/bin/lesspipe %s'
+#     USER = 'mslmerbay'
+#     DISPLAY = ':0'
+#     SHLVL = '1'
+#     VIRTUAL_ENV_PROMPT = '(buildozer-env) '
+#     XDG_RUNTIME_DIR = '/run/user/1000/'
+#     PS1 = ('(buildozer-env) \\[\\e]0;\\u@\\h: '
+ '\\w\\a\\]${debian_chroot:+($debian_chroot)}\\[\\033[01;32m\\]\\u@\\h\\[\\033[00m\\]:\\[\\033[01;34m\\]\\w\\[\\033[00m\\]\\$ ')
+#     WSLENV = ''
+#     XDG_DATA_DIRS = '/usr/local/share:/usr/share:/var/lib/snapd/desktop'
+#     PATH = ('/home/mslmerbay/.buildozer/android/platform/apache-ant-1.9.4/bin:/home/mslmerbay/buildozer-env/bin:/home/mslmerbay/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Windows/system32:/mnt/c/Windows:/mnt/c/Windows/System32/Wbem:/mnt/c/Windows/System32/WindowsPowerShell/v1.0/:/mnt/c/Windows/System32/OpenSSH/:/mnt/c/Program '
+ 'Files/NVIDIA Corporation/NVIDIA App/NvDLISR:/mnt/c/Program Files '
+ '(x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program '
+ 'Files/nodejs/:/mnt/c/Program '
+ 'Files/Git/cmd:/mnt/c/Users/erbay/AppData/Local/Programs/Python/Python37-32/Scripts/:/mnt/c/Users/erbay/AppData/Local/Programs/Python/Python37-32/:/mnt/c/Users/erbay/AppData/Local/Programs/Python/Python311-32/Scripts/:/mnt/c/Users/erbay/AppData/Local/Programs/Python/Python311-32/:/mnt/c/Users/erbay/AppData/Local/Programs/Python/Python311/Scripts/:/mnt/c/Users/erbay/AppData/Local/Programs/Python/Python311/:/mnt/c/Users/erbay/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/erbay/AppData/Local/Programs/Microsoft '
+ 'VS '
+ 'Code/bin:/mnt/c/Users/erbay/AppData/Roaming/npm:/mnt/c/Users/erbay/AppData/Local/Programs/Ollama:/snap/bin:/home/mslmerbay/.local/bin')
+#     DBUS_SESSION_BUS_ADDRESS = 'unix:path=/run/user/1000/bus'
+#     HOSTTYPE = 'x86_64'
+#     PULSE_SERVER = 'unix:/mnt/wslg/PulseServer'
+#     OLDPWD = '/mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER'
+#     _ = '/home/mslmerbay/buildozer-env/bin/buildozer'
+#     PACKAGES_PATH = '/home/mslmerbay/.buildozer/android/packages'
+#     ANDROIDSDK = '/home/mslmerbay/.buildozer/android/platform/android-sdk'
+#     ANDROIDNDK = '/home/mslmerbay/.buildozer/android/platform/android-ndk-r25b'
+#     ANDROIDAPI = '31'
+#     ANDROIDMINAPI = '21'
+#
+# Buildozer failed to execute the last command
+# The error might be hidden in the log above this error
+# Please read the full log, and search for it before
+# raising an issue with buildozer itself.
+# In case of a bug report, please add a full log with log_level = 2
+(buildozer-env) mslmerbay@DESKTOP-55A8O96:/mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER$
+(buildozer-env) mslmerbay@DESKTOP-55A8O96:/mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER$ buildozer android debug 2>&1 > /tmp/build.log; grep -i "error\|exception\|traceback\|cannot\|fatal\|no such\|ImportError\|ModuleNotFound" /tmp/build.log | grep -v "ENVIRONMENT\|#.*=" | head -30
+[WARNING]: prerequisites.py is experimental and does not support all prerequisites yet.
+[WARNING]: Please report any issues to the python-for-android issue tracker.
+[WARNING]: prerequisites.py is experimental and does not support all prerequisites yet.
+[WARNING]: Please report any issues to the python-for-android issue tracker.
+[WARNING]: prerequisites.py is experimental and does not support all prerequisites yet.
+[WARNING]: Please report any issues to the python-for-android issue tracker.
+[WARNING]: prerequisites.py is experimental and does not support all prerequisites yet.
+[WARNING]: Please report any issues to the python-for-android issue tracker.
+[INFO]:    Recipe kivy: version "2.3.0" requested
+[INFO]:    Will compile for the following archs: armeabi-v7a, arm64-v8a
+[INFO]:    Found Android API target in $ANDROIDAPI: 31
+[INFO]:    Available Android APIs are (31)
+[INFO]:    Requested API target 31 is available, continuing.
+[INFO]:    Found NDK dir in $ANDROIDNDK: /home/mslmerbay/.buildozer/android/platform/android-ndk-r25b
+[INFO]:    Found NDK version 25b
+[INFO]:    Getting NDK API version (i.e. minimum supported API) from user argument
+[INFO]:    ccache is missing, the build will not be optimized in the future.
+[DEBUG]:   All possible dists: [<Distribution: name elixir with recipes (freetype, hostpython3, jpeg, libffi, openssl, png, sdl2_image, sdl2_mixer, sdl2_ttf, sqlite3, python3, sdl2, setuptools, cython, pillow, six, numpy, pyjnius, android, kivy, urllib3, idna, plyer, chardet, requests, certifi)>]
+[DEBUG]:   Dist matching name and arch: [<Distribution: name elixir with recipes (freetype, hostpython3, jpeg, libffi, openssl, png, sdl2_image, sdl2_mixer, sdl2_ttf, sqlite3, python3, sdl2, setuptools, cython, pillow, six, numpy, pyjnius, android, kivy, urllib3, idna, plyer, chardet, requests, certifi)>]
+[DEBUG]:   Dist matching ndk_api and recipe: [<Distribution: name elixir with recipes (freetype, hostpython3, jpeg, libffi, openssl, png, sdl2_image, sdl2_mixer, sdl2_ttf, sqlite3, python3, sdl2, setuptools, cython, pillow, six, numpy, pyjnius, android, kivy, urllib3, idna, plyer, chardet, requests, certifi)>]
+[INFO]:    Of the existing distributions, the following meet the given requirements:
+[INFO]:         elixir: min API 21, includes recipes (freetype, hostpython3, jpeg, libffi, openssl, png, sdl2_image, sdl2_mixer, sdl2_ttf, sqlite3, python3, sdl2, setuptools, cython, pillow, six, numpy, pyjnius, android, kivy, urllib3, idna, plyer, chardet, requests, certifi), built for archs (armeabi-v7a, arm64-v8a)
+[INFO]:    elixir has compatible recipes, using this one
+grep -i "gradle\|FAILURE\|BUILD FAILED\|What went wrong\|aapt\|merger" /tmp/build.log | head -20
+[WARNING]: prerequisites.py is experimental and does not support all prerequisites yet.
+[WARNING]: Please report any issues to the python-for-android issue tracker.
+[WARNING]: prerequisites.py is experimental and does not support all prerequisites yet.
+[WARNING]: Please report any issues to the python-for-android issue tracker.
+[INFO]:    Will compile for the following archs: armeabi-v7a, arm64-v8a
+[INFO]:    Found Android API target in $ANDROIDAPI: 31
+[INFO]:    Available Android APIs are (31)
+[INFO]:    Requested API target 31 is available, continuing.
+[INFO]:    Found NDK dir in $ANDROIDNDK: /home/mslmerbay/.buildozer/android/platform/android-ndk-r25b
+[INFO]:    Found NDK version 25b
+[INFO]:    Getting NDK API version (i.e. minimum supported API) from user argument
+[INFO]:    ccache is missing, the build will not be optimized in the future.
+[DEBUG]:   All possible dists: [<Distribution: name elixir with recipes (freetype, hostpython3, jpeg, libffi, openssl, png, sdl2_image, sdl2_mixer, sdl2_ttf, sqlite3, python3, sdl2, setuptools, cython, pillow, six, numpy, pyjnius, android, kivy, urllib3, idna, plyer, chardet, requests, certifi)>]
+[DEBUG]:   Dist matching name and arch: [<Distribution: name elixir with recipes (freetype, hostpython3, jpeg, libffi, openssl, png, sdl2_image, sdl2_mixer, sdl2_ttf, sqlite3, python3, sdl2, setuptools, cython, pillow, six, numpy, pyjnius, android, kivy, urllib3, idna, plyer, chardet, requests, certifi)>]
+[DEBUG]:   Dist matching ndk_api and recipe: [<Distribution: name elixir with recipes (freetype, hostpython3, jpeg, libffi, openssl, png, sdl2_image, sdl2_mixer, sdl2_ttf, sqlite3, python3, sdl2, setuptools, cython, pillow, six, numpy, pyjnius, android, kivy, urllib3, idna, plyer, chardet, requests, certifi)>]
+[INFO]:    Of the existing distributions, the following meet the given requirements:
+[INFO]:         elixir: min API 21, includes recipes (freetype, hostpython3, jpeg, libffi, openssl, png, sdl2_image, sdl2_mixer, sdl2_ttf, sqlite3, python3, sdl2, setuptools, cython, pillow, six, numpy, pyjnius, android, kivy, urllib3, idna, plyer, chardet, requests, certifi), built for archs (armeabi-v7a, arm64-v8a)
+[INFO]:    elixir has compatible recipes, using this one
+[DEBUG]:   All possible dists: [<Distribution: name elixir with recipes (freetype, hostpython3, jpeg, libffi, openssl, png, sdl2_image, sdl2_mixer, sdl2_ttf, sqlite3, python3, sdl2, setuptools, cython, pillow, six, numpy, pyjnius, android, kivy, urllib3, idna, plyer, chardet, requests, certifi)>]
+[DEBUG]:   Dist matching name and arch: [<Distribution: name elixir with recipes (freetype, hostpython3, jpeg, libffi, openssl, png, sdl2_image, sdl2_mixer, sdl2_ttf, sqlite3, python3, sdl2, setuptools, cython, pillow, six, numpy, pyjnius, android, kivy, urllib3, idna, plyer, chardet, requests, certifi)>]
+[DEBUG]:   Dist matching ndk_api and recipe: [<Distribution: name elixir with recipes (freetype, hostpython3, jpeg, libffi, openssl, png, sdl2_image, sdl2_mixer, sdl2_ttf, sqlite3, python3, sdl2, setuptools, cython, pillow, six, numpy, pyjnius, android, kivy, urllib3, idna, plyer, chardet, requests, certifi)>]
+[INFO]:    Of the existing distributions, the following meet the given requirements:
+[INFO]:         elixir: min API 21, includes recipes (freetype, hostpython3, jpeg, libffi, openssl, png, sdl2_image, sdl2_mixer, sdl2_ttf, sqlite3, python3, sdl2, setuptools, cython, pillow, six, numpy, pyjnius, android, kivy, urllib3, idna, plyer, chardet, requests, certifi), built for archs (armeabi-v7a, arm64-v8a)
+[INFO]:    elixir has compatible recipes, using this one
+[INFO]:    -> directory context /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/bootstrap_builds/sdl2
+[INFO]:    <- directory context /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/python-for-android
+[INFO]:    -> directory context /mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/dists/elixir
+# The error might be hidden in the log above this error
+(buildozer-env) mslmerbay@DESKTOP-55A8O96:/mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER$ grep -i "gradle\|FAILURE\|BUILD FAILED\|What went wrong\|aapt\|merger" /tmp/build.log | head -20
+                        [--java-build-tool {auto,ant,gradle}] [--copy-libs]
+  --java-build-tool {auto,ant,gradle}
+BUILD FAILURE: No main.py(c) found in your app directory. This
+(buildozer-env) mslmerbay@DESKTOP-55A8O96:/mnt/c/Users/erbay/OneDrive/Desktop/ELIXIR-GEO-ANALYZER$

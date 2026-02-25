@@ -1,0 +1,140 @@
+#include <SoftwareSerial.h>
+SoftwareSerial SerialBT(10, 11); // RX, TX
+
+// -------- PINLER --------
+const int sensorPin  = A0;
+const int buttonPin  = 4;
+const int ledPin     = 9;
+const int btStatePin = 12;
+
+// -------- AYARLAR --------
+#define FIRST_SAMPLE_COUNT 23
+#define MEDIAN_SAMPLES     5
+#define BUTTON_LOCK_MS     150
+#define LONG_PRESS_MS      3000
+#define FAST_INTERVAL_MS   150
+
+bool firstBatchDone = false;
+bool fastMode       = false;
+bool longPressUsed  = false;
+
+unsigned long lastButtonTime  = 0;
+unsigned long buttonPressTime = 0;
+unsigned long lastFastMillis  = 0;
+
+int groundBaseline = 0;
+
+// -------- MEDIAN --------
+int readMedian(int samples) {
+  int buffer[MEDIAN_SAMPLES];
+
+  for (int i = 0; i < samples; i++) {
+    buffer[i] = analogRead(sensorPin);
+    delayMicroseconds(80);
+  }
+
+  // Basit sıralama
+  for (int i = 0; i < samples - 1; i++) {
+    for (int j = i + 1; j < samples; j++) {
+      if (buffer[j] < buffer[i]) {
+        int temp = buffer[i];
+        buffer[i] = buffer[j];
+        buffer[j] = temp;
+        buffer[j] = temp;
+      }
+    }
+  }
+
+  return buffer[samples / 2];
+}
+
+// -------- OUTPUT --------
+void sendValue(int samples) {
+
+  int raw = readMedian(samples);
+
+  // DC OFFSET
+  int value = raw - groundBaseline;
+
+  Serial.println(value);
+  SerialBT.println(value);
+}
+
+// ---------- SETUP ----------
+void setup() {
+  Serial.begin(9600);
+  SerialBT.begin(9600);
+
+  pinMode(buttonPin, INPUT_PULLUP);
+  pinMode(ledPin, OUTPUT);
+  pinMode(btStatePin, INPUT);
+
+  digitalWrite(ledPin, LOW);
+}
+
+// ---------- LOOP ----------
+void loop() {
+
+  // BT STATE → LED
+  if (digitalRead(btStatePin)) {
+    digitalWrite(ledPin, HIGH);
+  } else {
+    digitalWrite(ledPin, LOW);
+  }
+
+  bool btn = (digitalRead(buttonPin) == LOW);
+
+  if (btn && buttonPressTime == 0) {
+    buttonPressTime = millis();
+    longPressUsed = false;
+  }
+
+  if (btn && !longPressUsed &&
+      millis() - buttonPressTime >= LONG_PRESS_MS) {
+
+    fastMode = true;
+    longPressUsed = true;
+    lastFastMillis = millis();
+  }
+
+  if (!btn && buttonPressTime != 0) {
+
+    unsigned long pressDuration = millis() - buttonPressTime;
+    buttonPressTime = 0;
+
+    if (fastMode && pressDuration < LONG_PRESS_MS) {
+      fastMode = false;
+    }
+    else if (!fastMode &&
+             pressDuration < LONG_PRESS_MS &&
+             millis() - lastButtonTime >= BUTTON_LOCK_MS) {
+
+      lastButtonTime = millis();
+
+      if (!firstBatchDone) {
+
+        long sum = 0;
+        for (int i = 0; i < FIRST_SAMPLE_COUNT; i++) {
+          sum += analogRead(sensorPin);
+          delay(10);
+        }
+        groundBaseline = sum / FIRST_SAMPLE_COUNT;
+
+        for (int i = 0; i < FIRST_SAMPLE_COUNT; i++) {
+          sendValue(MEDIAN_SAMPLES);
+          delay(50);
+        }
+
+        firstBatchDone = true;
+      }
+      else {
+        sendValue(MEDIAN_SAMPLES);
+      }
+    }
+  }
+
+  if (fastMode && millis() - lastFastMillis >= FAST_INTERVAL_MS) {
+    sendValue(MEDIAN_SAMPLES);
+    lastFastMillis = millis();
+  }
+}
